@@ -181,7 +181,8 @@ body {
 .about-stat b {
   display: block;
   font-size: clamp(24px, 3vw, 34px);
-  color: var(--brand-yellow);
+  font-variant-numeric: tabular-nums;
+  color: var(--brand-red);
   line-height: 1.1;
 }
 

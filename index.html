@@ -211,7 +211,8 @@
     .about-stat b {
       display: block;
       font-size: clamp(24px, 3vw, 34px);
-      color: var(--brand-yellow);
+      font-variant-numeric: tabular-nums;
+      color: var(--brand-red);
       line-height: 1.1
     }
 
@@ -2084,7 +2085,7 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 The Yellow Chilli. All rights reserved.</span>
-        <span>Created &amp; Developed by <a href="https://10dumbs.com" target="_blank" rel="noopener">10dumbs</a></span>
+        <span>Created &amp; Developed by Kads Digital Solutions</span>
       </div>
     </div>
   </footer>
@@ -2310,24 +2311,48 @@
     // Initialize scroll listeners, first hero dish, loader hide, and stats counter
     addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll);
     show(true); onScroll();
-    setTimeout(function () { var ld = $('loader'); if (ld) ld.classList.add('hide') }, 2400);
     var statsEl = document.querySelector('.about-stats');
-    if (statsEl && 'IntersectionObserver' in window) {
+    function initStats() {
+      if (!statsEl) return;
+      var statEls = Array.prototype.slice.call(statsEl.querySelectorAll('[data-count]'));
+      if (!('IntersectionObserver' in window)) {
+        statEls.forEach(function (el) { el.textContent = el.dataset.count + (el.dataset.suffix || ''); });
+        return;
+      }
+      var statRaf = 0, active = false;
+      function setStatZero() {
+        statEls.forEach(function (el) { el.textContent = '0' + (el.dataset.suffix || ''); });
+      }
+      function runStats() {
+        cancelAnimationFrame(statRaf);
+        var start = performance.now(), dur = 1600;
+        function tick(now) {
+          var t = Math.min(1, (now - start) / dur), ease = 1 - Math.pow(1 - t, 3);
+          statEls.forEach(function (el) {
+            el.textContent = Math.round(+el.dataset.count * ease) + (el.dataset.suffix || '');
+          });
+          if (t < 1) statRaf = requestAnimationFrame(tick);
+        }
+        statRaf = requestAnimationFrame(tick);
+      }
       var obs = new IntersectionObserver(function (entries) {
-        if (!entries[0].isIntersecting) return;
-        obs.disconnect();
-        statsEl.querySelectorAll('[data-count]').forEach(function (el) {
-          var target = +el.dataset.count, sfx = el.dataset.suffix || '', start = performance.now(), dur = 1400;
-          function tick(now) {
-            var t = Math.min(1, (now - start) / dur), ease = 1 - Math.pow(1 - t, 3);
-            el.textContent = Math.round(target * ease) + sfx;
-            if (t < 1) requestAnimationFrame(tick);
-          }
-          requestAnimationFrame(tick);
-        });
-      }, { threshold: 0.35 });
+        var entry = entries[0];
+        if (entry.intersectionRatio >= 0.25 && !active) {
+          active = true;
+          runStats();
+        } else if (entry.intersectionRatio === 0 && active) {
+          active = false;
+          cancelAnimationFrame(statRaf);
+          setStatZero();
+        }
+      }, { threshold: [0, 0.25] });
       obs.observe(statsEl);
     }
+    setTimeout(function () {
+      var ld = $('loader');
+      if (ld) ld.classList.add('hide');
+      initStats();
+    }, 2400);
   </script>
 </body>
 
