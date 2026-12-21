@@ -4,19 +4,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Verdant Table — Modern Kitchen &amp; Grill</title>
+  <title>Yellow Chilli — Signature Plates</title>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
+    /* Theme Variables & Base Styles */
     :root {
-      --bg: #f9fbfb;
+      --bg: #ffffff;
       box-sizing: border-box;
-      --page: #f9fbfb;
-      --ink: #121d1d;
-      --brand-red: #0F5C5C;
-      --brand-yellow: #E08E45;
-      --brand-yellow-bright: #F2B272;
-      --brand-orange: #C96F3B;
-      --brand-green: #2E7D6F
+      --page: #ffffff;
+      --ink: #131213;
+      --brand-red: #C30B12;
+      --brand-yellow: #FCBA00;
+      --brand-yellow-bright: #FFE507;
+      --brand-orange: #FB9400;
+      --brand-green: #3D861B
     }
 
     html,
@@ -30,14 +31,21 @@
       font-family: 'Poppins', 'Futura', 'Century Gothic', system-ui, sans-serif
     }
 
+    /* Hero Scroll Container */
+    .scroller {
+      height: 400vh;
+      position: relative
+    }
+
+    /* Signature Dish Marquee Strip */
     .dish-strip {
       position: relative;
       z-index: 2;
       width: 100%;
       overflow: hidden;
-      background: #f3f8f7;
-      border-top: 1px solid rgba(224, 142, 69, .32);
-      border-bottom: 1px solid rgba(15, 92, 92, .14);
+      background: #fffdf8;
+      border-top: 1px solid rgba(252, 186, 0, .28);
+      border-bottom: 1px solid rgba(195, 11, 18, .12);
       padding: 18px 0;
       user-select: none
     }
@@ -78,7 +86,7 @@
       border-radius: 50%;
       object-fit: cover;
       background: #fff;
-      border: 2px solid rgba(224, 142, 69, .45);
+      border: 2px solid rgba(252, 186, 0, .45);
       flex: 0 0 auto;
       display: block
     }
@@ -141,7 +149,7 @@
       grid-template-columns: 1.15fr 1fr;
       gap: clamp(32px, 5vw, 72px);
       align-items: center;
-      background: #f0f5f4
+      background: #faf7f0
     }
 
     .about-vis {
@@ -180,7 +188,7 @@
       font-size: clamp(30px, 4vw, 52px);
       line-height: 1.12;
       margin: 0 0 18px;
-      color: var(--brand-yellow)
+      color: var(--brand-red)
     }
 
     .about-copy p {
@@ -197,7 +205,7 @@
       gap: 18px;
       margin-top: 30px;
       padding-top: 26px;
-      border-top: 1px solid rgba(224, 142, 69, .35)
+      border-top: 1px solid rgba(252, 186, 0, .35)
     }
 
     .about-stat b {
@@ -245,7 +253,7 @@
       font-size: clamp(30px, 4vw, 50px);
       line-height: 1.12;
       margin: 0;
-      color: var(--brand-yellow)
+      color: var(--brand-red)
     }
 
     .menu-grid {
@@ -297,8 +305,8 @@
       font-weight: 700;
       margin: 0;
       padding-left: 10px;
-      border-left: 3px solid var(--brand-red);
-      color: var(--brand-yellow)
+      border-left: 3px solid var(--brand-yellow);
+      color: #fff
     }
 
     @media (max-width:640px) {
@@ -324,7 +332,7 @@
       padding: 56px 24px;
       color: var(--ink);
       text-align: center;
-      background: radial-gradient(circle at center, rgb(255 255 255 / 0%), rgb(255 255 255 / 0%)), url(images/special-bg.jpg) center / cover no-repeat fixed;
+        background: radial-gradient(circle at center, rgb(255 255 255 / 0%), rgb(255 255 255 / 0%)), url(images/special-bg.jpg) center / cover no-repeat fixed;
     }
 
     .specials-inner {
@@ -356,7 +364,7 @@
       font-size: clamp(32px, 5vw, 60px);
       line-height: 1.1;
       margin: 0 0 18px;
-      color: var(--brand-yellow)
+      color: var(--brand-red)
     }
 
     .specials-inner p {
@@ -378,7 +386,7 @@
       padding: 8px 18px;
       border-radius: 99px;
       background: rgba(255, 255, 255, .78);
-      border: 1px solid rgba(15, 92, 92, .16);
+      border: 1px solid rgba(195, 11, 18, .16);
       backdrop-filter: blur(6px);
       font-size: 13px;
       font-weight: 600;
@@ -387,9 +395,9 @@
 
     /* Horizontal Scroll Gallery Section */
     .gal-scroller {
-      height: 380vh;
+      height: 260vh;
       position: relative;
-      background: #e8f0ee
+      background: #f5f2eb
     }
 
     .gallery {
@@ -399,7 +407,7 @@
       height: 100svh;
       min-height: 560px;
       box-sizing: border-box;
-      background: #e8f0ee;
+      background: #f5f2eb;
       padding: 88px 0 40px;
       display: flex;
       flex-direction: column;
@@ -424,7 +432,7 @@
       font-size: clamp(30px, 4vw, 50px);
       line-height: 1.12;
       margin: 0;
-      color: var(--brand-yellow)
+      color: var(--brand-red)
     }
 
     .gal-track {
@@ -440,11 +448,11 @@
       flex: 0 0 clamp(260px, 23vw, 360px);
       border-radius: 7px;
       overflow: hidden;
-      background: #d5e2df
+      background: #e5e2da
     }
 
     .gal-card:nth-child(odd) {
-      height: 500px
+      height: 550px
     }
 
     .gal-card:nth-child(even) {
@@ -504,7 +512,7 @@
       box-sizing: border-box;
       width: 100%;
       padding: 88px max(40px, calc((100% - 1600px) / 2)) 104px;
-      background: #f3f8f7
+      background: #fdf8f3
     }
 
     .blog-head {
@@ -520,7 +528,7 @@
       font-size: clamp(30px, 4vw, 50px);
       line-height: 1.12;
       margin: 0;
-      color: var(--brand-yellow)
+      color: var(--brand-red)
     }
 
     .blog-grid {
@@ -577,7 +585,7 @@
       font-size: 20px;
       line-height: 1.35;
       margin: 0 0 10px;
-      color: var(--brand-yellow)
+      color: #fff
     }
 
     .blog-body p {
@@ -593,12 +601,12 @@
       gap: 6px;
       font-size: 13px;
       font-weight: 700;
-      color: #fff;
+      color: var(--brand-yellow);
       cursor: pointer
     }
 
     .blog-more:hover {
-      color: var(--brand-yellow)
+      color: #fff
     }
 
     @media (max-width:640px) {
@@ -622,7 +630,7 @@
       font-size: clamp(30px, 4vw, 50px);
       line-height: 1.12;
       margin: 0 0 16px;
-      color: var(--brand-yellow)
+      color: var(--brand-red)
     }
 
     .contact-info>p {
@@ -636,7 +644,7 @@
     .contact-form {
       padding: 34px;
       border-radius: 20px;
-      border: 1px solid rgba(15, 92, 92, .14);
+      border: 1px solid rgba(195, 11, 18, .14);
       background: #fff;
       display: grid;
       gap: 16px
@@ -662,7 +670,7 @@
       box-sizing: border-box;
       padding: 12px 14px;
       border-radius: 10px;
-      border: 1px solid rgba(18, 29, 29, .16);
+      border: 1px solid rgba(19, 18, 19, .16);
       font: 500 14px 'Poppins', system-ui, sans-serif;
       color: var(--ink);
       background: #fff;
@@ -729,7 +737,7 @@
     .reserve-backdrop {
       position: absolute;
       inset: 0;
-      background: rgba(18, 29, 29, .52);
+      background: rgba(19, 18, 19, .52);
       backdrop-filter: blur(4px);
       opacity: 0;
       transition: opacity .3s ease
@@ -772,7 +780,7 @@
       font-size: clamp(24px, 3vw, 32px);
       line-height: 1.15;
       margin: 0 0 8px;
-      color: var(--brand-yellow)
+      color: var(--brand-red)
     }
 
     .reserve-sub {
@@ -830,7 +838,7 @@
       box-sizing: border-box;
       padding: 11px 14px;
       border-radius: 10px;
-      border: 1px solid rgba(18, 29, 29, .16);
+      border: 1px solid rgba(19, 18, 19, .16);
       font: 500 14px 'Poppins', system-ui, sans-serif;
       color: var(--ink);
       background: #fff;
@@ -905,22 +913,11 @@
     }
 
     .footer-logo {
-      display: inline-flex;
-      align-items: center;
+      display: inline-block;
       background: #fff;
-      padding: 10px 18px;
+      padding: 10px 16px;
       border-radius: 12px;
-      color: var(--brand-red);
-      font-weight: 800;
-      font-size: 18px;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
       margin-bottom: 16px
-    }
-
-    .footer-logo span {
-      color: var(--brand-yellow);
-      margin-left: 6px
     }
 
     .footer-logo img {
@@ -1045,45 +1042,20 @@
       }
     }
 
-    /* Hero Video Banner */
+    /* Hero Sticky Banner */
     .banner {
-      position: relative;
-      width: 100%;
-      height: 90vh;
-      height: 90svh;
-      min-height: 540px;
-      overflow: hidden;
-      background: var(--ink);
-      color: #fff
-    }
-
-    .hero-video {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      pointer-events: none
-    }
-
-    .hero-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(90deg, rgba(18, 29, 29, .82) 0%, rgba(18, 29, 29, .54) 48%, rgba(18, 29, 29, .24) 100%);
-      pointer-events: none
-    }
-
-    .hero-inner {
-      position: relative;
-      z-index: 2;
+      position: sticky;
+      top: 0;
       width: 100%;
       max-width: 1600px;
-      height: 100%;
       margin: 0 auto;
-      box-sizing: border-box;
-      padding: 96px 40px 40px;
-      display: flex;
-      align-items: center
+      height: 100vh;
+      height: 100svh;
+      min-height: 420px;
+      border-radius: 0;
+      overflow: hidden;
+      background: #ffffff;
+      color: var(--ink)
     }
 
     /* Fixed Header & Navigation */
@@ -1093,14 +1065,8 @@
       left: 0;
       right: 0;
       z-index: 100;
-      background: linear-gradient(180deg, rgba(18, 29, 29, .58) 0%, rgba(18, 29, 29, 0) 100%);
-      border-bottom: 1px solid transparent;
-      transition: background .3s ease, border-color .3s ease, backdrop-filter .3s ease
-    }
-
-    header.scrolled {
-      background: rgba(255, 255, 255, .95);
-      border-bottom-color: rgba(15, 92, 92, .08);
+      background: rgba(255, 255, 255, .94);
+      border-bottom: 1px solid rgba(195, 11, 18, .08);
       backdrop-filter: blur(10px)
     }
 
@@ -1117,43 +1083,10 @@
       gap: 16px
     }
 
-    nav .logo-text {
-      margin-right: auto;
-      font-size: clamp(18px, 2.2vw, 24px);
-      font-weight: 800;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: #fff;
-      text-decoration: none;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: color .25s ease
-    }
-
-    nav .logo-text span {
-      color: var(--brand-yellow)
-    }
-
-    header.scrolled nav .logo-text {
-      color: var(--brand-red)
-    }
-
     nav .logo {
       margin-right: auto;
       height: clamp(34px, 5vw, 90px);
       width: auto;
-      display: block
-    }
-
-    nav .logo-dark {
-      display: none
-    }
-
-    header.scrolled nav .logo-light {
-      display: none
-    }
-
-    header.scrolled nav .logo-dark {
       display: block
     }
 
@@ -1166,14 +1099,10 @@
     .nav-links>span {
       position: relative;
       padding: 6px 12px;
-      color: rgba(255, 255, 255, .92);
+      color: #52525b;
       cursor: pointer;
       white-space: nowrap;
       transition: color .25s
-    }
-
-    header.scrolled .nav-links>span {
-      color: #52525b
     }
 
     .nav-links>span::after {
@@ -1192,13 +1121,8 @@
 
     .nav-links>span:hover,
     .nav-links>span.on {
-      color: var(--brand-yellow);
+      color: var(--brand-red);
       font-weight: 600
-    }
-
-    header.scrolled .nav-links>span:hover,
-    header.scrolled .nav-links>span.on {
-      color: var(--brand-red)
     }
 
     .nav-links>span:hover::after,
@@ -1394,7 +1318,6 @@
       left: .42em;
       bottom: .55em;
       background: var(--brand-red);
-      box-shadow: inset 0 0 0 .14em var(--brand-red);
       animation-delay: 1.1s
     }
 
@@ -1507,93 +1430,235 @@
       }
     }
 
+    /* Hero Copy, Dish Title & Plate Showcase */
     .hero-copy {
-      max-width: 560px;
+      position: absolute;
+      left: 40px;
+      top: 50%;
+      transform: translateY(-50%);
+      max-width: 460px;
+      z-index: 4;
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 18px
+      gap: 14px
     }
 
-    .hero-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: .2em;
-      text-transform: uppercase;
-      color: var(--brand-yellow)
-    }
-
-    .hero-eyebrow::before {
-      content: '';
-      width: 24px;
-      height: 2px;
-      background: var(--brand-red)
-    }
-
-    .hero-title {
-      margin: 0;
-      font-size: clamp(36px, 4.8vw, 68px);
+    .title {
+      display: flex;
+      justify-content: flex-start;
       font-weight: 800;
-      line-height: 1.06;
-      letter-spacing: -.02em;
-      color: var(--brand-yellow)
+      font-size: clamp(32px, 4.4vw, 64px);
+      line-height: 1;
+      white-space: nowrap
+    }
+
+    .title i {
+      font-style: normal;
+      display: inline-block;
+      color: var(--brand-red);
+      transition: transform .8s cubic-bezier(.2, .8, .2, 1), opacity .6s, filter .6s
+    }
+
+    .title.enter i {
+      transform: translateY(110%);
+      opacity: 0;
+      filter: blur(8px)
+    }
+
+    .title.exit i {
+      transform: translateY(-110%);
+      opacity: 0;
+      filter: blur(8px)
     }
 
     .hero-desc {
       margin: 0;
-      font-size: 16px;
+      font-size: 15px;
       line-height: 1.7;
-      color: rgba(255, 255, 255, .86);
-      max-width: 500px
+      color: #52525b;
+      transition: opacity .55s, transform .55s cubic-bezier(.2, .8, .2, 1)
+    }
+
+    .hero-desc.enter {
+      opacity: 0;
+      transform: translateY(24px)
+    }
+
+    .hero-desc.exit {
+      opacity: 0;
+      transform: translateY(-24px)
     }
 
     .hero-cta {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      margin-top: 4px;
-      padding: 14px 30px;
+      padding: 13px 28px;
       border-radius: 99px;
       border: 0;
       background: var(--brand-yellow);
       color: #fff;
       font: 600 14px 'Poppins', system-ui, sans-serif;
       cursor: pointer;
-      transition: color .2s, transform .2s
+      transition: color .2s, opacity .55s .08s, transform .55s .08s cubic-bezier(.2, .8, .2, 1)
+    }
+
+    .hero-cta.enter {
+      opacity: 0;
+      transform: translateY(24px)
+    }
+
+    .hero-cta.exit {
+      opacity: 0;
+      transform: translateY(-24px)
     }
 
     .hero-cta:hover {
+      color: #fff
+    }
+
+    .plate {
+      position: absolute;
+      left: 68%;
+      top: 50%;
+      width: clamp(220px, 34%, 420px);
+      aspect-ratio: 1;
+      margin: calc(clamp(220px, 34%, 420px)/-2) 0 0 calc(clamp(220px, 34%, 420px)/-2);
+      z-index: 2;
+      transition: transform .9s cubic-bezier(.2, .8, .2, 1), opacity .6s, filter .6s
+    }
+
+    .plate.enter {
+      transform: translateY(-70%) rotate(-90deg) scale(.7);
+      opacity: 0;
+      filter: blur(8px)
+    }
+
+    .plate.exit {
+      transform: translateY(70%) rotate(90deg) scale(.7);
+      opacity: 0;
+      filter: blur(8px)
+    }
+
+    .plate img,
+    .fl img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      pointer-events: none;
+      user-select: none
+    }
+
+    .plate img.round {
+      border-radius: 50%;
+      object-fit: cover;
+      border: 6px solid rgba(255, 255, 255, .9)
+    }
+
+    #floats {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      transition: opacity .5s
+    }
+
+    #floats.out {
+      opacity: 0
+    }
+
+    .fl {
+      position: absolute;
+      aspect-ratio: 1
+    }
+
+    .hero-arrows {
+      position: absolute;
+      left: 40px;
+      bottom: 32px;
+      z-index: 6;
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .arrow {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 0;
+      background: var(--brand-yellow);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: color .2s, transform .2s
+    }
+
+    .arrow:hover {
       color: #fff;
       transform: translateY(-1px)
     }
 
+    .arrow svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      stroke-width: 2.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none
+    }
+
     @media (max-width:860px) {
-      .hero-inner {
-        padding: 88px 24px 36px
+      .hero-copy {
+        left: 24px
+      }
+
+      .hero-arrows {
+        left: 24px
       }
     }
 
     @media (max-width:768px) {
-      .hero-overlay {
-        background: rgba(18, 29, 29, .62)
-      }
-
-      .hero-inner {
-        justify-content: center;
-        text-align: center
+      .arrow {
+        width: 38px;
+        height: 38px
       }
 
       .hero-copy {
-        align-items: center
+        left: 24px;
+        right: 24px;
+        top: 16%;
+        transform: none;
+        max-width: none;
+        align-items: center;
+        text-align: center
+      }
+
+      .hero-arrows {
+        left: 50%;
+        bottom: 24px;
+        transform: translateX(-50%)
+      }
+
+      .title {
+        justify-content: center;
+        font-size: clamp(30px, 8vw, 46px)
+      }
+
+      .plate {
+        left: 50%;
+        top: 62%
       }
     }
 
     @media (max-width:640px) {
-      .hero-inner {
-        padding: 84px 20px 32px
+      .hero-copy {
+        left: 20px;
+        right: 20px
       }
     }
 
@@ -1602,6 +1667,7 @@
     .hero-cta,
     .contact-btn,
     .reserve-submit,
+    .arrow,
     .reserve-close,
     .footer-social a {
       position: relative;
@@ -1613,6 +1679,7 @@
     .hero-cta::before,
     .contact-btn::before,
     .reserve-submit::before,
+    .arrow::before,
     .reserve-close::before,
     .footer-social a::before {
       content: '';
@@ -1629,6 +1696,7 @@
     .hero-cta:hover::before,
     .contact-btn:hover::before,
     .reserve-submit:hover::before,
+    .arrow:hover::before,
     .reserve-close:hover::before,
     .footer-social a:hover::before {
       transform: translateX(0)
@@ -1672,118 +1740,103 @@
 <body>
   <!-- Page Loader -->
   <div id="loader">
-    <div class="logo-wrap" aria-label="verdant table">
+    <div class="logo-wrap" aria-label="the yellow chilli">
       <span class="w red">
-        <i class="ch" style="--d:0">v</i><i class="ch" style="--d:1">e</i><i class="ch" style="--d:2">r</i><i class="ch"
-          style="--d:3">d</i><i class="ch" style="--d:4">a</i><i class="ch" style="--d:5">n</i><i class="ch"
-          style="--d:6">t</i>
+        <i class="ch" style="--d:0">t</i><i class="ch" style="--d:1">h</i><i class="ch" style="--d:2">e</i>
       </span>
       <span class="w gold">
-        <span class="logo-o" style="--d:7">
+        <i class="ch" style="--d:3">y</i><i class="ch" style="--d:4">e</i><i class="ch" style="--d:5">l</i><i class="ch"
+          style="--d:6">l</i><span class="logo-o" style="--d:7">
           <svg viewBox="0 0 100 100">
-            <path d="M50 14 C76 24 84 54 68 78 C54 90 34 86 24 72 C16 50 28 24 50 14 Z" fill="#0F5C5C" />
-            <path d="M50 22 C48 44 46 66 42 82" stroke="#F2B272" stroke-width="4.5" stroke-linecap="round" fill="none" />
-            <path d="M48 48 C58 42 66 36 72 32" stroke="#F2B272" stroke-width="3.5" stroke-linecap="round" fill="none" />
+            <path d="M74 16 C86 38 74 74 34 86 C20 90 12 82 22 72 C46 58 60 38 62 18 Z" fill="#C30B12" />
+            <path d="M68 24 C70 44 58 66 30 78" stroke="#ff8a7a" stroke-width="5" stroke-linecap="round" fill="none" />
+            <path d="M62 18 C66 6 76 2 80 8 C74 14 71 18 70 22 Z" fill="#3D861B" />
           </svg>
           <span class="bubbles"><i class="bbl b1"></i><i class="bbl b2"></i><i class="bbl b3"></i><i
               class="bbl b4"></i><i class="bbl b5"></i><i class="bbl b6"></i><i class="bbl b7"></i><i
               class="bbl b8"></i></span>
-        </span>
+        </span><i class="ch" style="--d:8">w</i>
       </span>
       <span class="w red">
-        <i class="ch" style="--d:8">t</i><i class="ch" style="--d:9">a</i><i class="ch" style="--d:10">b</i><i
-          class="ch" style="--d:11">l</i><i class="ch" style="--d:12">e</i>
+        <i class="ch" style="--d:9">c</i><i class="ch" style="--d:10">h</i><i class="ch" style="--d:11">i</i><i
+          class="ch" style="--d:12">l</i><i class="ch" style="--d:13">l</i><i class="ch" style="--d:14">i</i>
       </span>
     </div>
   </div>
   <!-- Fixed Site Header & Navigation -->
   <header>
     <nav>
-      <span class="logo-text" data-scroll="#sc">Verdant<span>Table</span></span>
+      <img src="Logo.png" alt="The Yellow Chilli" class="logo">
       <div class="nav-links">
-        <span class="on" data-scroll="#sc">Home</span><span data-scroll="#about">Story</span><span
-          data-scroll="#menu">Menu</span><span data-scroll="#specials">Signature</span><span>Events</span><span
+        <span class="on" data-scroll="#sc">Home</span><span data-scroll="#about">About</span><span
+          data-scroll="#menu">Menu</span><span data-scroll="#specials">Specials</span><span>Catering</span><span
           data-scroll="#gallery">Gallery</span><span data-scroll="#contact">Contact</span>
       </div>
-      <button type="button" class="nav-btn" id="openReserve"><span class="btn-tx"><span>Book a Table</span><span
-            aria-hidden="true">Book a Table</span></span></button>
+      <button type="button" class="nav-btn" id="openReserve"><span class="btn-tx"><span>Reserve a Table</span><span aria-hidden="true">Reserve a Table</span></span></button>
     </nav>
   </header>
-  <!-- Hero Video Banner -->
-  <section class="banner" id="sc">
-    <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
-      <source src="bannervi2.mp4" type="video/mp4">
-    </video>
-    <div class="hero-overlay"></div>
-    <div class="hero-inner">
+  <!-- Hero Sticky Scroll Showcase -->
+  <div class="scroller" id="sc">
+    <div class="banner" id="b">
       <div class="hero-copy">
-        <div class="hero-eyebrow">Verdant Table</div>
-        <h1 class="hero-title">Seasonal Flavors, <span>Fire-Kissed Daily</span></h1>
-        <p class="hero-desc">Fresh garden herbs, wood-fired specialties, and slow-simmered house plates crafted to order
-          in a warm modern kitchen.</p>
-        <button type="button" class="hero-cta" id="heroCta" data-scroll="#menu"><span class="btn-tx"><span>View
-              Menu</span><span aria-hidden="true">View Menu</span></span></button>
+        <div class="title" id="t"></div>
+        <p class="hero-desc" id="heroDesc"></p>
+        <button class="hero-cta" id="heroCta" data-scroll="#menu"><span class="btn-tx"><span>Explore Menu</span><span aria-hidden="true">Explore Menu</span></span></button>
+      </div>
+      <div class="plate" id="pl"></div>
+      <div id="floats"></div>
+      <div class="hero-arrows">
+        <button class="arrow prev" id="prev" aria-label="Previous dish"><svg viewBox="0 0 24 24">
+            <polyline points="15 18 9 12 15 6" />
+          </svg></button>
+        <button class="arrow next" id="next" aria-label="Next dish"><svg viewBox="0 0 24 24">
+            <polyline points="9 18 15 12 9 6" />
+          </svg></button>
       </div>
     </div>
-  </section>
+  </div>
   <!-- Signature Dishes Marquee Strip -->
-  <section class="dish-strip" aria-label="Featured Plates">
+  <section class="dish-strip" aria-label="Signature Dishes">
     <div class="strip-track">
       <div class="strip-group">
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-tandoori.png"
-            alt="Charcoal Grill"><span>Charcoal Grill</span></div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-paneer.png" alt="Herb Skewers"><span>Herb
-            Skewers</span></div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-biryani.png" alt="Spiced Rice"><span>Spiced
-            Rice</span></div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-chilliwok.png" alt="Pepper Wok"><span>Pepper
-            Wok</span></div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-thali.png" alt="Tasting Board"><span>Tasting
-            Board</span></div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-makhani.png" alt="House Curry"><span>House
-            Curry</span></div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/menu-dosa.jpg" alt="Crisp Crepe"><span>Crisp
-            Crepe</span></div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/gal-skewers.jpg"
-            alt="Ember Bites"><span>Ember Bites</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-tandoori.png" alt="Tandoor"><span>Tandoor</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-paneer.png" alt="Paneer Tikka"><span>Paneer Tikka</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-biryani.png" alt="Dum Biryani"><span>Dum Biryani</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-chilliwok.png" alt="Chilli Wok"><span>Chilli Wok</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-thali.png" alt="Royal Thali"><span>Royal Thali</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-makhani.png" alt="Butter Masala"><span>Butter Masala</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/menu-dosa.jpg" alt="Masala Dosa"><span>Masala Dosa</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/gal-skewers.jpg" alt="Tandoori Skewers"><span>Skewers</span></div>
       </div>
       <div class="strip-group" aria-hidden="true">
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-tandoori.png" alt=""><span>Charcoal
-            Grill</span></div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-paneer.png" alt=""><span>Herb Skewers</span>
-        </div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-biryani.png" alt=""><span>Spiced Rice</span>
-        </div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-chilliwok.png" alt=""><span>Pepper Wok</span>
-        </div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-thali.png" alt=""><span>Tasting Board</span>
-        </div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/plate-makhani.png" alt=""><span>House
-            Curry</span></div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/menu-dosa.jpg" alt=""><span>Crisp Crepe</span>
-        </div>
-        <div class="strip-item" data-scroll="#menu"><img src="images/gal-skewers.jpg" alt=""><span>Ember Bites</span>
-        </div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-tandoori.png" alt=""><span>Tandoor</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-paneer.png" alt=""><span>Paneer Tikka</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-biryani.png" alt=""><span>Dum Biryani</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-chilliwok.png" alt=""><span>Chilli Wok</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-thali.png" alt=""><span>Royal Thali</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/plate-makhani.png" alt=""><span>Butter Masala</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/menu-dosa.jpg" alt=""><span>Masala Dosa</span></div>
+        <div class="strip-item" data-scroll="#menu"><img src="images/gal-skewers.jpg" alt=""><span>Skewers</span></div>
       </div>
     </div>
   </section>
   <!-- About Us Section -->
   <section class="about" id="about">
     <div class="about-vis">
-      <img src="images/about-verdant.jpg" alt="Verdant Table Dining Room Exterior" class="about-plate">
+      <img src="images/about-hotel.png" alt="The Yellow Chilli Restaurant Exterior" class="about-plate">
     </div>
     <div class="about-copy">
-      <div class="about-eyebrow">Our Story</div>
-      <h2>Honest Ingredients, Elevated Every Evening</h2>
-      <p>At <strong>Verdant Table</strong>, every plate starts with market-fresh produce, house-toasted aromatics, and
-        time-honored cooking techniques reimagined for today's table. Lorem ipsum dolor sit amet, consectetur adipiscing
-        elit, sed do eiusmod tempor incididunt.</p>
-      <p>From vibrant herb-marinated grills to comforting slow-braised bowls, our kitchen prepares each dish from scratch
-        to deliver crisp textures and unforgettable flavor.</p>
+      <div class="about-eyebrow">About Us</div>
+      <h2>Redefining Indian Food, One Plate at a Time</h2>
+      <p>At <strong>The Yellow Chilli</strong>, every dish begins with hand-roasted whole spices, heirloom recipes, and
+        the unmistakable warmth of fresh yellow chillies. Our kitchen brings together smoky clay-oven tandoor classics
+        and slow-simmered regional curries with a vibrant modern touch.</p>
+      <p>From aromatic saffron biryanis to sizzling wok-tossed plates, we craft every meal fresh to order using honest
+        ingredients and bold, balanced flavors.</p>
       <div class="about-stats">
-        <div class="about-stat"><b data-count="50" data-suffix="+">0+</b><span>Seasonal Plates</span></div>
-        <div class="about-stat"><b data-count="100" data-suffix="%">0%</b><span>Fresh Local Produce</span></div>
-        <div class="about-stat"><b data-count="12" data-suffix="+">0+</b><span>Years of Craft</span></div>
+        <div class="about-stat"><b data-count="40" data-suffix="+">0+</b><span>Signature Dishes</span></div>
+        <div class="about-stat"><b data-count="100" data-suffix="%">0%</b><span>Fresh Whole Spices</span></div>
+        <div class="about-stat"><b data-count="15" data-suffix="+">0+</b><span>Years of Craft</span></div>
       </div>
     </div>
   </section>
@@ -1791,72 +1844,72 @@
   <section class="menu" id="menu">
     <div class="menu-head">
       <div>
-        <div class="about-eyebrow">Sample Menu</div>
-        <h2>Fresh Picks from Our Kitchen</h2>
+        <div class="about-eyebrow">Our Menu</div>
+        <h2>Crafted Fresh from the Kitchen</h2>
       </div>
     </div>
     <div class="menu-grid" id="mgrid">
-      <article class="menu-card" data-cat="grill">
-        <img src="images/menu-tandoori.jpg" alt="Wood-Fired Herb Grill" class="menu-img">
+      <article class="menu-card" data-cat="tandoor">
+        <img src="images/menu-tandoori.jpg" alt="Tandoori Chicken Tikka" class="menu-img">
         <div class="menu-body">
           <div class="menu-top">
-            <h3>Wood-Fired Herb Grill</h3>
-          </div>
-        </div>
-      </article>
-      <article class="menu-card" data-cat="board">
-        <img src="images/menu-thali.jpg" alt="Grand Tasting Board" class="menu-img">
-        <div class="menu-body">
-          <div class="menu-top">
-            <h3>Grand Tasting Board</h3>
-          </div>
-        </div>
-      </article>
-      <article class="menu-card" data-cat="rice">
-        <img src="images/menu-biryani.jpg" alt="Aromatic Harvest Rice" class="menu-img">
-        <div class="menu-body">
-          <div class="menu-top">
-            <h3>Aromatic Harvest Rice</h3>
-          </div>
-        </div>
-      </article>
-      <article class="menu-card" data-cat="wok">
-        <img src="images/menu-chilli.jpg" alt="Glazed Pepper Bites" class="menu-img">
-        <div class="menu-body">
-          <div class="menu-top">
-            <h3>Glazed Pepper Bites</h3>
+            <h3>Tandoori Chicken Tikka</h3>
           </div>
         </div>
       </article>
       <article class="menu-card" data-cat="curry">
-        <img src="images/menu-butter.jpg" alt="Velvet Tomato Simmer" class="menu-img">
+        <img src="images/menu-thali.jpg" alt="Royal Indian Thali" class="menu-img">
         <div class="menu-body">
           <div class="menu-top">
-            <h3>Velvet Tomato Simmer</h3>
+            <h3>Royal Indian Thali</h3>
           </div>
         </div>
       </article>
-      <article class="menu-card" data-cat="grill">
-        <img src="images/gal-tikka.jpg" alt="Charred Cottage Skewers" class="menu-img">
+      <article class="menu-card" data-cat="biryani">
+        <img src="images/menu-biryani.jpg" alt="Saffron Dum Biryani" class="menu-img">
         <div class="menu-body">
           <div class="menu-top">
-            <h3>Charred Cottage Skewers</h3>
-          </div>
-        </div>
-      </article>
-      <article class="menu-card" data-cat="rice">
-        <img src="images/menu-rice.jpg" alt="Smoky Pilaf Platter" class="menu-img">
-        <div class="menu-body">
-          <div class="menu-top">
-            <h3>Smoky Pilaf Platter</h3>
+            <h3>Saffron Dum Biryani</h3>
           </div>
         </div>
       </article>
       <article class="menu-card" data-cat="wok">
-        <img src="images/menu-dosa.jpg" alt="Golden Savoury Crepe" class="menu-img">
+        <img src="images/menu-chilli.jpg" alt="Crispy Chilli Paneer" class="menu-img">
         <div class="menu-body">
           <div class="menu-top">
-            <h3>Golden Savoury Crepe</h3>
+            <h3>Crispy Chilli Paneer</h3>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-cat="curry">
+        <img src="images/menu-butter.jpg" alt="Yellow Chilli Butter Masala" class="menu-img">
+        <div class="menu-body">
+          <div class="menu-top">
+            <h3>Yellow Chilli Butter Masala</h3>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-cat="tandoor">
+        <img src="images/gal-tikka.jpg" alt="Smoky Paneer Tikka" class="menu-img">
+        <div class="menu-body">
+          <div class="menu-top">
+            <h3>Smoky Paneer Tikka</h3>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-cat="biryani">
+        <img src="images/menu-rice.jpg" alt="Tandoori Rice Platter" class="menu-img">
+        <div class="menu-body">
+          <div class="menu-top">
+            <h3>Tandoori Rice Platter</h3>
+          </div>
+        </div>
+      </article>
+      <article class="menu-card" data-cat="wok">
+        <img src="images/menu-dosa.jpg" alt="Crispy Masala Dosa" class="menu-img">
+        <div class="menu-body">
+          <div class="menu-top">
+            <h3>Crispy Masala Dosa</h3>
           </div>
         </div>
       </article>
@@ -1865,11 +1918,16 @@
   <!-- Chef's Special Recipe Section -->
   <section class="specials" id="specials">
     <div class="specials-inner" id="spTx">
-      <div class="specials-eyebrow">House Signature</div>
-      <h2>The Verdant Table Roast</h2>
-      <p>Slow-roasted heirloom tomatoes, toasted coriander seed, sweet basil, and a touch of smoked sea salt come
-        together in our signature velvety house sauce — finished with browned butter and garden herbs. Lorem ipsum dolor
-        sit amet, consectetur adipiscing elit.</p>
+      <div class="specials-eyebrow">Chef's Special Recipe</div>
+      <h2>The Yellow Chilli Secret</h2>
+      <p>Sun-ripened yellow chillies, slow-simmered vine tomatoes, roasted fenugreek leaves, and hand-pounded garam
+        masala come together in our signature velvety makhani reduction — finished with cultured butter and a swirl of
+        fresh cream.</p>
+      <!-- <div class="specials-notes">
+      <span class="specials-note">4-Hour Slow Simmer</span>
+      <span class="specials-note">Sun-Dried Yellow Chillies</span>
+      <span class="specials-note">Stone-Ground Spices</span>
+    </div> -->
     </div>
   </section>
   <!-- Horizontal Scroll Gallery Section -->
@@ -1878,35 +1936,22 @@
       <div class="gallery-head">
         <div>
           <div class="about-eyebrow">Gallery</div>
-          <h2>Moments Around the Table</h2>
+          <h2>From Our Kitchen Table</h2>
         </div>
       </div>
       <div class="gal-track" id="galTrack">
-        <div class="gal-card"><img src="images/blog-2.jpg" alt="Herb Skewers"><span class="gal-label">Herb
+        <div class="gal-card"><img src="images/blog-2.jpg" alt="Paneer Tikka"><span class="gal-label">Paneer
+            Tikka</span></div>
+        <div class="gal-card"><img src="images/blog-3.jpg" alt="Butter Masala"><span class="gal-label">Butter
+            Masala</span></div>
+        <div class="gal-card"><img src="images/menu-thali.jpg" alt="Chef's Feast"><span class="gal-label">Chef's
+            Feast</span></div>
+        <div class="gal-card"><img src="images/gal-dosa.jpg" alt="Masala Dosa"><span class="gal-label">Masala
+            Dosa</span></div>
+        <div class="gal-card"><img src="images/gal-skewers.jpg" alt="Tandoori Skewers"><span class="gal-label">Tandoori
             Skewers</span></div>
-        <div class="gal-card"><img src="images/blog-3.jpg" alt="House Simmer"><span class="gal-label">House
-            Simmer</span></div>
-        <div class="gal-card"><img src="images/menu-thali.jpg" alt="Tasting Board"><span class="gal-label">Tasting
-            Board</span></div>
-        <div class="gal-card"><img src="images/gal-dosa.jpg" alt="Crisp Crepe"><span class="gal-label">Crisp
-            Crepe</span></div>
-        <div class="gal-card"><img src="images/gal-skewers.jpg" alt="Ember Skewers"><span class="gal-label">Ember
-            Skewers</span></div>
-        <div class="gal-card"><img src="images/blog-1.jpg" alt="Herb Pantry"><span class="gal-label">Herb Pantry</span>
+        <div class="gal-card"><img src="images/blog-1.jpg" alt="Spice Craft"><span class="gal-label">Spice Craft</span>
         </div>
-        <div class="gal-card"><img src="images/menu-biryani.jpg" alt="Harvest Rice"><span class="gal-label">Harvest
-            Rice</span></div>
-        <div class="gal-card"><img src="images/menu-chilli.jpg" alt="Pepper Bites"><span class="gal-label">Pepper
-            Bites</span></div>
-        <div class="gal-card"><img src="images/menu-tandoori.jpg" alt="Wood-Fired Grill"><span
-            class="gal-label">Wood-Fired
-            Grill</span></div>
-        <div class="gal-card"><img src="images/menu-butter.jpg" alt="Sauce &amp; Flatbread"><span
-            class="gal-label">Sauce &amp; Flatbread</span></div>
-        <div class="gal-card"><img src="images/menu-rice.jpg" alt="Pilaf Platter"><span class="gal-label">Pilaf
-            Platter</span></div>
-        <div class="gal-card"><img src="images/gal-tikka.jpg" alt="Charred Bites"><span class="gal-label">Charred
-            Bites</span></div>
       </div>
     </div>
   </section>
@@ -1914,37 +1959,37 @@
   <section class="blog" id="blog">
     <div class="blog-head">
       <div>
-        <div class="about-eyebrow">Latest Journal</div>
-        <h2>Notes, Recipes &amp; Seasonal Stories</h2>
+        <div class="about-eyebrow">From Our Journal</div>
+        <h2>Stories, Spices &amp; Kitchen Notes</h2>
       </div>
     </div>
     <div class="blog-grid">
       <article class="blog-card">
-        <div class="blog-thumb"><img src="images/blog-1.jpg" alt="Building a Balanced Pantry Blend">
+        <div class="blog-thumb"><img src="images/blog-1.jpg" alt="The Secret Behind Our Yellow Chilli Spice Blend">
         </div>
         <div class="blog-body">
-          <h3>Building a Balanced House Spice &amp; Herb Blend</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Discovering how gentle roasting unlocks vibrant
-            aroma without overpowering fresh seasonal produce.</p>
-          <span class="blog-more">Read Article →</span>
-        </div>
-      </article>
-      <article class="blog-card">
-        <div class="blog-thumb"><img src="images/blog-2.jpg" alt="Cooking Over Open Charcoal"></div>
-        <div class="blog-body">
-          <h3>Why Cooking Over Open Charcoal Changes Everything</h3>
-          <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Exploring how high-heat embers seal in
-            natural juices and add subtle smokiness.</p>
-          <span class="blog-more">Read Article →</span>
+          <h3>The Secret Behind Our Sun-Dried Yellow Chilli Blend</h3>
+          <p>Why yellow chillies bring fruity warmth and golden color without overwhelming the delicate balance of whole
+            roasted spices.</p>
+          <span class="blog-more">Read More →</span>
         </div>
       </article>
       <article class="blog-card">
-        <div class="blog-thumb"><img src="images/blog-3.jpg" alt="Slow-Simmered House Sauces"></div>
+        <div class="blog-thumb"><img src="images/blog-2.jpg" alt="Mastering the Clay Tandoor"></div>
         <div class="blog-body">
-          <h3>The Art of Patience in Slow-Simmered House Sauces</h3>
-          <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. A look behind our morning kitchen prep
-            for rich, velvety reductions.</p>
-          <span class="blog-more">Read Article →</span>
+          <h3>Mastering the Clay Tandoor for Smoky Paneer &amp; Skewers</h3>
+          <p>How high-heat charcoal and a yogurt-chilli marinade lock in juiciness while creating that signature charred
+            crust.</p>
+          <span class="blog-more">Read More →</span>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-thumb"><img src="images/blog-3.jpg" alt="Slow-Simmered Makhani Reduction"></div>
+        <div class="blog-body">
+          <h3>Why Great Makhani Gravy Takes Four Hours of Patience</h3>
+          <p>Inside our morning prep: vine-ripened tomatoes, toasted fenugreek, and slow-simmered cream for a velvety
+            finish.</p>
+          <span class="blog-more">Read More →</span>
         </div>
       </article>
     </div>
@@ -1952,25 +1997,24 @@
   <!-- Contact Us Section -->
   <section class="contact" id="contact">
     <div class="contact-info">
-      <div class="about-eyebrow">Get in Touch</div>
-      <h2>Connect With Verdant Table</h2>
-      <p>Planning a group dinner, private event, or casual evening out? Send us a quick message and our hospitality team
-        will reply shortly.</p>
+      <div class="about-eyebrow">Contact Us</div>
+      <h2>Visit The Yellow Chilli</h2>
+      <p>Planning a family dinner, private celebration, or table reservation? Reach out to our team and we'll make it
+        unforgettable.</p>
     </div>
     <form class="contact-form" id="cform">
       <div class="form-row">
-        <label>Full Name<input type="text" required placeholder="Alex Morgan"></label>
-        <label>Email Address<input type="email" required placeholder="alex@example.com"></label>
+        <label>Full Name<input type="text" required placeholder="Your name"></label>
+        <label>Email Address<input type="email" required placeholder="you@example.com"></label>
       </div>
       <div class="form-row">
-        <label>Phone Number<input type="tel" placeholder="+1 (555) 010-0000"></label>
-        <label>Guests / Topic<input type="text" placeholder="Table for 4 / General Inquiry"></label>
+        <label>Phone Number<input type="tel" placeholder="+1 (555) 000-0000"></label>
+        <label>Guests / Subject<input type="text" placeholder="Table for 4 / Inquiry"></label>
       </div>
       <label>Message<textarea required
-          placeholder="Share your preferred date, time, or any questions..."></textarea></label>
-      <button type="submit" class="contact-btn"><span class="btn-tx"><span>Send Inquiry</span><span
-            aria-hidden="true">Send Inquiry</span></span></button>
-      <div class="contact-msg" id="cmsg">Thank you! Your inquiry has been received by the Verdant Table demo team.</div>
+          placeholder="Tell us your preferred date, time, or question..."></textarea></label>
+      <button type="submit" class="contact-btn"><span class="btn-tx"><span>Send Message</span><span aria-hidden="true">Send Message</span></span></button>
+      <div class="contact-msg" id="cmsg">Thank you! Your message has been received by The Yellow Chilli team.</div>
     </form>
   </section>
   <!-- Site Footer -->
@@ -1978,9 +2022,9 @@
     <div class="footer-inner">
       <div class="footer-grid">
         <div class="footer-brand">
-          <div class="footer-logo">Verdant<span>Table</span></div>
-          <p>Modern seasonal dining inspired by fresh coastal ingredients, wood-fired cooking, and relaxed hospitality.
-          </p>
+          <div class="footer-logo"><img src="Logo.png" alt="The Yellow Chilli"></div>
+          <p>Handcrafted Indian cuisine blending heirloom whole spices, smoky tandoor grills, and vibrant modern
+            plating.</p>
           <div class="footer-social" aria-label="Social Media">
             <a href="#" aria-label="Instagram" title="Instagram">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -2011,36 +2055,36 @@
           </div>
         </div>
         <div class="footer-col">
-          <h4>Navigate</h4>
+          <h4>Explore</h4>
           <ul>
             <li data-scroll="#sc">Home</li>
-            <li data-scroll="#about">Our Story</li>
-            <li data-scroll="#menu">Sample Menu</li>
-            <li data-scroll="#specials">Signature</li>
+            <li data-scroll="#about">About Us</li>
+            <li data-scroll="#menu">Our Menu</li>
+            <li data-scroll="#specials">Special Recipe</li>
             <li data-scroll="#gallery">Gallery</li>
-            <li data-scroll="#blog">Journal</li>
+            <li data-scroll="#blog">Blog</li>
             <li data-scroll="#contact">Contact</li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Opening Hours</h4>
+          <h4>Hours</h4>
           <ul>
-            <li>Mon – Thu: 12:00 PM – 10:00 PM</li>
-            <li>Fri – Sun: 12:00 PM – 11:30 PM</li>
-            <li>Weekend Brunch: 10:00 AM – 2:00 PM</li>
+            <li>Tue – Fri: 11:30 AM – 10:30 PM</li>
+            <li>Sat – Sun: 11:30 AM – 11:30 PM</li>
+            <li>Monday: Closed</li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Location</h4>
+          <h4>Visit Us</h4>
           <ul>
-            <li>108 Harborview Boulevard, Suite 12</li>
-            <li>+1 (555) 019-4820</li>
-            <li>contact@verdanttable.example</li>
+            <li>245 Spice Avenue, Downtown District</li>
+            <li>+1 (555) 234-8910</li>
+            <li>hello@theyellowchilli.com</li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Verdant Table. All rights reserved.</span>
+        <span>© 2026 The Yellow Chilli. All rights reserved.</span>
         <span>Created &amp; Developed by Kads Digital Solutions</span>
       </div>
     </div>
@@ -2051,9 +2095,9 @@
     <aside class="reserve-drawer" role="dialog" aria-modal="true" aria-labelledby="reserveTitle">
       <div class="reserve-head">
         <div>
-          <div class="about-eyebrow">Booking</div>
-          <h2 id="reserveTitle">Book a Table</h2>
-          <p class="reserve-sub">Reserve your spot at Verdant Table for dinner, weekend brunch, or private dining.</p>
+          <div class="about-eyebrow">Table Reservation</div>
+          <h2 id="reserveTitle">Reserve a Table</h2>
+          <p class="reserve-sub">Book your table at The Yellow Chilli for lunch, dinner, or special celebrations.</p>
         </div>
         <button type="button" class="reserve-close" id="closeReserve" aria-label="Close reservation form">
           <svg viewBox="0 0 24 24">
@@ -2063,10 +2107,10 @@
         </button>
       </div>
       <form class="reserve-form" id="rform">
-        <label>Full Name<input type="text" id="rname" required placeholder="Alex Morgan"></label>
+        <label>Full Name<input type="text" id="rname" required placeholder="Your name"></label>
         <div class="form-row">
-          <label>Email Address<input type="email" required placeholder="alex@example.com"></label>
-          <label>Phone Number<input type="tel" required placeholder="+1 (555) 010-0000"></label>
+          <label>Email Address<input type="email" required placeholder="you@example.com"></label>
+          <label>Phone Number<input type="tel" required placeholder="+1 (555) 000-0000"></label>
         </div>
         <div class="form-row">
           <label>Date<input type="date" id="rdate" required></label>
@@ -2082,33 +2126,129 @@
             </select>
           </label>
         </div>
-        <label>Party Size
+        <label>Guests
           <select required>
             <option>2 Guests</option>
             <option>3 Guests</option>
             <option>4 Guests</option>
             <option>5 Guests</option>
             <option>6 Guests</option>
-            <option>8+ Guests (Private Table)</option>
+            <option>8+ Guests (Large Party)</option>
           </select>
         </label>
-        <label>Special Requests<textarea
-            placeholder="Allergies, seating preference, or occasion notes..."></textarea></label>
-        <button type="submit" class="reserve-submit"><span class="btn-tx"><span>Confirm Booking</span><span
-              aria-hidden="true">Confirm Booking</span></span></button>
-        <div class="reserve-msg" id="rmsg">Thank you! Your booking request has been received by the Verdant Table demo
-          team.</div>
+        <label>Special Requests<textarea placeholder="Seating preference, dietary notes, or celebration..."></textarea></label>
+        <button type="submit" class="reserve-submit"><span class="btn-tx"><span>Confirm Reservation</span><span aria-hidden="true">Confirm Reservation</span></span></button>
+        <div class="reserve-msg" id="rmsg">Thank you! Your table reservation request has been received by The Yellow Chilli team.</div>
       </form>
     </aside>
   </div>
   <script>
-    // DOM lookup helper & header scroll state
-    var $ = function (id) { return document.getElementById(id) };
-    var hdr = document.querySelector('header');
+    // Signature dishes & floating ingredients data for hero carousel
+    var T = [
+      {
+        n: 'TANDOORI',
+        bg: '#d4820a',
+        img: 'images/plate-tandoori.png',
+        round: false,
+        price: '$18',
+        d: 'Charred tandoori skewers, mint chutney, pickled red onion & zesty yellow chilli.',
+        fl: ['yellowchilli', 'lemon', 'onion', 'cilantro', 'yellowchilli', 'lemon']
+      },
+      {
+        n: 'PANEER TIKKA',
+        bg: '#c8231c',
+        img: 'images/plate-paneer.png',
+        round: false,
+        price: '$20',
+        d: 'Golden grilled paneer skewers in rich yellow masala curry with herb basmati rice & crisp red onion.',
+        fl: ['yellowchilli', 'onion', 'cilantro', 'garlic', 'redchilli', 'onion']
+      },
+      {
+        n: 'BIRYANI',
+        bg: '#2b6b3c',
+        img: 'images/plate-biryani.png',
+        round: false,
+        price: '$22',
+        d: 'Saffron basmati rice, roasted cashews, crispy shallots, whole spices & fresh mint.',
+        fl: ['staranise', 'yellowchilli', 'cilantro', 'onion', 'garlic', 'staranise']
+      },
+      {
+        n: 'CHILLIWOK',
+        bg: '#2c328f',
+        img: 'images/plate-chilliwok.png',
+        round: false,
+        price: '$19',
+        d: 'Crispy wok-tossed chilli glaze, bell peppers, toasted sesame, scallions & yellow chilli.',
+        fl: ['yellowchilli', 'redchilli', 'garlic', 'onion', 'cilantro', 'yellowchilli']
+      }
+    ];
 
-    // Update header style and horizontal gallery scroll position
+    var ING = {
+      yellowchilli: 'images/ing-yellowchilli.png',
+      redchilli: 'images/ing-redchilli.png',
+      lemon: 'images/ing-lemon.png',
+      onion: 'images/ing-onion.png',
+      cilantro: 'images/ing-cilantro.png',
+      garlic: 'images/ing-garlic.png',
+      staranise: 'images/ing-staranise.png'
+    };
+
+    // Preload all plate and ingredient images for smooth transitions
+    T.forEach(function (t) { var im = new Image(); im.src = t.img });
+    Object.keys(ING).forEach(function (k) { var im = new Image(); im.src = ING[k] });
+
+    var i = 0, busy = false;
+    var $ = function (id) { return document.getElementById(id) };
+    function rnd(s) { return function () { s = (s * 9301 + 49297) % 233280; return s / 233280 } }
+
+    function plateHTML(t) {
+      return '<img src="' + t.img + '" alt="' + t.n + '"' + (t.round ? ' class="round"' : '') + '>';
+    }
+
+    var P = [[46, 20, 7.5], [82, 18, 8], [86, 62, 8], [48, 68, 7.5], [64, 14, 6.5], [70, 75, 7.5]];
+    function floats(t) {
+      var h = '', r = rnd(5 + i);
+      P.forEach(function (p, k) {
+        var kind = t.fl[k % t.fl.length];
+        var rot = Math.round((r() - 0.5) * 45);
+        h += '<div class="fl" style="left:' + p[0] + '%;top:' + p[1] + '%;width:' + p[2] + '%;animation-delay:-' + (r() * 4).toFixed(1) + 's"><img src="' + ING[kind] + '" alt="' + kind + '" style="transform:rotate(' + rot + 'deg)"></div>';
+      });
+      return h;
+    }
+
+    // Split title into per-character <i> spans while preserving word spaces
+    function letters(n) { return n.split('').map(function (ch, k) { return '<i style="transition-delay:' + (k * 35) + 'ms">' + (ch === ' ' ? '&nbsp;' : ch) + '</i>' }).join('') }
+
+    // Render active hero dish with enter transition
+    function show(first) {
+      var t = T[i];
+      $('b').style.setProperty('--bg', t.bg);
+      $('t').innerHTML = letters(t.n);
+      $('heroDesc').textContent = t.d;
+      $('pl').innerHTML = plateHTML(t);
+      $('floats').innerHTML = floats(t);
+      if (first) return;
+      $('t').classList.add('enter'); $('pl').classList.add('enter'); $('heroDesc').classList.add('enter'); $('heroCta').classList.add('enter');
+      void $('t').offsetWidth;
+      requestAnimationFrame(function () { $('t').classList.remove('enter'); $('pl').classList.remove('enter'); $('floats').classList.remove('out'); $('heroDesc').classList.remove('enter'); $('heroCta').classList.remove('enter') });
+    }
+
+    // Animate dish transition when scroll or arrow changes active slide
+    function go(n) {
+      if (n === i || busy) return; busy = true;
+      $('t').classList.add('exit'); $('pl').classList.add('exit'); $('floats').classList.add('out'); $('heroDesc').classList.add('exit'); $('heroCta').classList.add('exit');
+      setTimeout(function () {
+        $('t').classList.remove('exit'); $('pl').classList.remove('exit'); $('heroDesc').classList.remove('exit'); $('heroCta').classList.remove('exit');
+        i = n; show(false);
+        setTimeout(function () { busy = false; onScroll() }, 900);
+      }, 650);
+    }
+
+    // Sync hero plate switching and horizontal gallery track with page scroll
+    function span() { return Math.max(1, $('sc').offsetHeight - innerHeight) }
+    function prog() { var sc = $('sc'); return Math.min(1, Math.max(0, -sc.getBoundingClientRect().top / span())) }
     function onScroll() {
-      if (hdr) hdr.classList.toggle('scrolled', scrollY > 40);
+      var p = prog(); go(Math.min(T.length - 1, Math.floor(p * T.length)));
       var gal = $('gallery'), gt = $('galTrack');
       if (gal && gt) {
         var gSpan = Math.max(1, gal.offsetHeight - innerHeight);
@@ -2117,8 +2257,11 @@
         gt.style.transform = 'translate3d(' + (-gp * maxShift).toFixed(1) + 'px,0,0)';
       }
     }
+    function jump(n) { scrollTo({ top: $('sc').offsetTop + (n + .5) / T.length * span(), behavior: 'smooth' }) }
 
-    // Smooth scrolling for navigation and footer links
+    // Smooth scroll controls for hero arrows and nav/footer links
+    $('prev').onclick = function () { jump((i - 1 + T.length) % T.length) };
+    $('next').onclick = function () { jump((i + 1) % T.length) };
     document.querySelectorAll('[data-scroll]').forEach(function (el) {
       el.onclick = function () {
         if (el.closest('.nav-links')) {
@@ -2165,10 +2308,9 @@
         rform.reset();
       };
     }
-
-    // Initialize scroll listeners, loader fade-out, and stats counter
+    // Initialize scroll listeners, first hero dish, loader hide, and stats counter
     addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll);
-    onScroll();
+    show(true); onScroll();
     var statsEl = document.querySelector('.about-stats');
     function initStats() {
       if (!statsEl) return;
